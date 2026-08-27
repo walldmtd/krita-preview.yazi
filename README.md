@@ -25,12 +25,12 @@ Add this to `yazi.toml`:
 ```toml
 [plugin]
 prepend_preloaders = [
-    { name = "*.kra", run = "krita-preview" },
-    { name = "*.kra~", run = "krita-preview" },
+    { url = "*.kra", run = "krita-preview" },
+    { url = "*.kra~", run = "krita-preview" },
 ]
 prepend_previewers = [
-    { name = "*.kra", run = "krita-preview" },
-    { name = "*.kra~", run = "krita-preview" },
+    { url = "*.kra", run = "krita-preview" },
+    { url = "*.kra~", run = "krita-preview" },
 ]
 ```
 
